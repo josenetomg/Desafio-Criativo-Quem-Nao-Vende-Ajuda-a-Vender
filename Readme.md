@@ -1,36 +1,36 @@
-🎯 Desafio Criativo: Quem Não Vende, Ajuda a Vender! O Poder da Argumentação
+# 🎯 Desafio Criativo: Quem Não Vende, Ajuda a Vender! O Poder da Argumentação
 
 Bem-vindo ao Desafio Criativo. 
 Seguindo as etapas propostas iremos criar um prompt claro e útil para auxilia as vendas usando IA.
 
-💡 Sobre o Exercício
+## 💡 Sobre o Exercício
 Um bom prompt nasce de intenção clara, contexto e instruções específicas. 
 Durante o desafio, organizamos nossas ideias e transformamos em  comandos claros.
 
-🧩 Construção Passo a Passo
+## 🧩 Construção Passo a Passo
 Cada etapa adicionou uma nova peça ao nosso prompt final. Na conclusão obtivemos um prompt capaz de orientar uma IA a produzir exatamente o que você imaginou.
 
-🚀 Como Resolver
+## 🚀 Como Resolver
 Siga cada passo com atenção, registre suas respostas e, ao final, una todos os elementos para formar seu prompt final. 
 Aproveite o processo criativo!
 
 Com isso, o caminho segue aberto.
-🧱 Passo 1: Defina a intenção
+### 🧱 Passo 1: Defina a intenção
 Nesta etapa, descrevemos o que queriamos que a IA faça e para quem.
 
-✍️ O que fazer
+### ✍️ O que fazer
 O que você quer gerar? Para quem? Qual o resultado esperado?
 
-📋 Modelo para você adaptar
+## 📋 Modelo para você adaptar
 Quero que a IA gere [tipo de conteúdo] para [público], com o objetivo de [resultado].
 
-✨ Exemplo preenchido
+### ✨ Exemplo preenchido
 Considere o seguinte contexto: rotina de estudos diária. O conteúdo deve ter formato de lista simples. Evite linguagem técnica.
 
 📋Quero que a IA gere um prompt para criar resumo de um processo de vendas  para vendedores e consultores de venda, com o objetivo de maximar as vendas e cumprir as metas .
 Ela deve observar as melhores tecnicas de vendas como Spin Seller e correlatos sugerindo estrategias para a melhoria dos resultados.
 
-✨ Resultado
+## ✨ Resultado
 Você é um Consultor de Vendas Sênior e Especialista em Sales Enablement. Seu objetivo é analisar o processo de vendas que vou te fornecer e criar um resumo executivo de alta performance para vendedores e consultores de vendas, com foco total em maximizar conversões e bater metas.
 
 Para estruturar esse resumo e as recomendações, utilize as melhores metodologias do mercado, como SPIN Selling (Situação, Problema, Implicação, Necessidade de Solução), BANT, Venda Consultiva e técnicas modernas de contorno de objeções.
@@ -46,6 +46,8 @@ Por favor, estruture a sua resposta nas seguintes seções:
 4. **Script de Contorno de Objeções:** Como a equipe deve responder às 3 principais objeções do nosso mercado (ex: "está caro", "vou pensar", "não tenho tempo").
 
 Antes de começar, me faça as perguntas necessárias sobre o meu produto/serviço, público-alvo e processo atual para que você possa customizar este material perfeitamente.
+
+## ✍️ Sugestões de Perguntas
 
 As perguntas seriam as seguintes :
 
